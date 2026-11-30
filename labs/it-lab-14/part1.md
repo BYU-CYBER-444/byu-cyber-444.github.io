@@ -68,7 +68,7 @@ graph LR
 
 | Variable | Required value | Purpose |
 |---|---|---|
-| `OLLAMA_HOST` | `0.0.0.0:11434` | Bind to all interfaces |
+| `OLLAMA_HOST` | `127.0.0.1:11434` | Bind to loopback only (Nginx handles external routing) |
 | `OLLAMA_MAX_LOADED_MODELS` | `2` | Limit concurrent loaded models |
 | `OLLAMA_NUM_PARALLEL` | `4` | Allow parallel inference threads |
 | `OLLAMA_KEEP_ALIVE` | `5m` | Unload idle models after 5 minutes |
@@ -85,7 +85,7 @@ LimitNOFILE=65536
 
 After saving the file, reload the systemd daemon and restart Ollama.
 
-Ollama binds to all interfaces but will only be reachable externally after the firewall port is opened in Part 3.
+Ollama listens only on the loopback interface. Nginx (Part 3) handles all external traffic through port 8080, so port 11434 never needs to be opened in the firewall.
 
 ## Verification
 

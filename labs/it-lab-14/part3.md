@@ -43,7 +43,12 @@ flowchart TD
 
 1. Install Nginx using `dnf`.
 2. Rocky Linux 9 runs SELinux in enforcing mode. Set the `httpd_can_network_connect` boolean to allow Nginx to proxy to backend processes.
-3. Open port 8080 in firewalld and reload the firewall rules.
+3. Install and start firewalld if it is not already running (`firewall-cmd --state` will tell you). Rocky Linux 9 minimal images often do not include it:
+   ```bash
+   sudo dnf install -y firewalld
+   sudo systemctl enable --now firewalld
+   ```
+4. Open port 8080 in firewalld and reload the firewall rules.
 
 {: .tip }
 > **firewalld: `--permanent` vs. runtime.** `firewall-cmd --add-port=... --permanent` persists the rule across reboots but does *not* activate it in the running firewall immediately. You must also run `firewall-cmd --reload` for the rule to take effect now. If a port appears open after reboot but closed before, you are missing the `--reload`.
@@ -130,7 +135,7 @@ If the second or third test below returns 200 instead of 401/403, re-run
 CODE1=$(curl -s -o /dev/null -w "%{http_code}" -X POST http://localhost:8080/api/generate \
     -H "X-API-Key: $API_KEY" \
     -H "Content-Type: application/json" \
-    -d '{"model":"llama3.2:1b","prompt":"Hello","stream":false}')
+    -d '{"model":"hf.co/bartowski/Llama-3.2-1B-Instruct-GGUF:Q4_K_M","prompt":"Hello","stream":false}')
 
 # Test 2: wrong key - expect HTTP 401
 CODE2=$(curl -s -o /dev/null -w "%{http_code}" http://localhost:8080/api/generate \
@@ -163,6 +168,6 @@ echo "auth_request" > ~/lab14-submission/part3_auth_directive.txt
 
 ---
 
-[← Prev: Part 2](part2) · [Next: Part 4 →](part4)
+[← Prev: Part 2](part2) · [Next: Self-Check & Grading →](grading)
 
 [← Back to Labs]({{ site.baseurl }}/labs/)

@@ -22,8 +22,6 @@ tooling installed, you will be able to:
   metrics from it (Part 2)
 - **Apply** a reverse-proxy security layer in front of the Ollama API, verifying
   that rate limits and API-key enforcement behave as configured (Part 3)
-- **Compose** a formal AI infrastructure governance policy with all eight required
-  sections and rationale notes for every prohibited data type and control (Part 4)
 
 ---
 
@@ -34,8 +32,8 @@ tooling installed, you will be able to:
 emailed at the start of the semester.
 
 **Starting conditions:** The VM is a fresh Rocky Linux 9 install. Ollama, Nginx,
-Python packages (`requests`, `prometheus_client`), and firewall rules are not yet
-configured. `git` and `curl` are present.
+the `requests` Python package, and firewall rules are not yet configured.
+`git`, `curl`, and `python3` are present.
 
 **Other tools used:**
 - Ollama - installed during Part 1
@@ -95,7 +93,6 @@ Run the capture commands after completing the part's setup steps.
 | [Part 1](part1) | Ollama Deployment and Model Management |
 | [Part 2](part2) | Inference Benchmarking |
 | [Part 3](part3) | API Gateway and Rate Limiting with Nginx |
-| [Part 4](part4) | AI Infrastructure Governance Policy |
 | [Self-Check & Grading](grading) | Verify your work and view the grading rubric |
 
 ---
