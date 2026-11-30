@@ -11,23 +11,24 @@ nav_order: 10
 
 ## Topics
 
-- On-prem virtualization administration: VM lifecycle (create/clone from template), snapshots, live resize, live migration - the operational skill IaC automates in the cloud
-- Infrastructure-as-Code (IaC) concepts and security implications
-- Ansible architecture (inventory, playbooks, roles, vault); idempotency and configuration drift detection
-- Terraform basics (providers, state, plan/apply); secrets management in IaC
-- Cloud computing service models: IaaS, PaaS, SaaS, FaaS
+- On-prem virtualization administration: VM creation, templates, snapshots, resizing, and migration
+- Cloud-init as first-boot configuration for a VM created from a cloud image
+- Infrastructure-as-Code (IaC): desired state, observed state, drift, review, and verification
+- Terraform basics: configuration, providers, state, plan/apply, and protecting secrets
+- Cloud service models and the responsibilities retained by the customer
+- Ansible as a preview of Week 11's host-configuration work
 
 ## Supplemental Readings & Videos
 
 ### Readings
 
-- [Ansible getting started](https://docs.ansible.com/ansible/latest/getting_started/index.html) — Introduces inventories, playbooks, and the workflow used to automate system configuration.
+- [Terraform CLI plan](https://developer.hashicorp.com/terraform/cli/commands/plan) — Explains how to review proposed infrastructure changes before applying them.
+- [Cloud-init documentation](https://docs.cloud-init.io/en/latest/) — Introduces first-boot configuration from cloud images.
 
-1q
 ---
 ## Slides
 
-[Configuration Management & Cloud Fundamentals]({{ site.baseurl }}/lectures/CYBER444_Week09_Configuration_Management_and_Cloud_Fundamentals.pptx)
+[Configuration Management & Cloud Fundamentals]({{ site.baseurl }}/lectures/CYBER444_Week10_Configuration_Management_and_Cloud_Fundamentals.pptx)
 
 ---
 
