@@ -2,7 +2,7 @@
 title: "Self-Check & Grading"
 parent: "IT LAB 14 - AI Inference Server Setup and Governance"
 grand_parent: Labs
-nav_order: 6
+nav_order: 5
 ---
 
 # Self-Check & Grading
@@ -56,23 +56,6 @@ check "part3_auth_test.json blocked_endpoint_status == 403" \
 check "part3_auth_directive.txt contains auth_request" \
     "grep -qi 'auth_request' $SUBDIR/part3_auth_directive.txt"
 
-echo "=== Part 4 ==="
-check "policy.md exists" \
-    "test -f $SUBDIR/policy.md"
-check "policy.md >= 600 words" \
-    "test \$(wc -w < $SUBDIR/policy.md) -ge 600"
-check "policy.md has all 8 sections" \
-    "python3 -c \"
-import re, sys
-t = open('$SUBDIR/policy.md').read()
-missing = [str(i) for i in range(1,9) if not re.search(rf'\b{i}\.', t)]
-sys.exit(1 if missing else 0)
-\""
-check "policy.md >= 6 prohibited types with Rationale" \
-    "test \$(grep -c '- Rationale:' $SUBDIR/policy.md) -ge 6"
-check "policy.md contains 'prompt injection'" \
-    "grep -qi 'prompt injection' $SUBDIR/policy.md"
-
 echo ""
 echo "Results: $PASS passed, $FAIL failed"
 [ $FAIL -eq 0 ] && echo "All checks pass - your VM is ready for grading." || echo "Fix the failures above before the lab deadline."
@@ -84,19 +67,23 @@ echo "Results: $PASS passed, $FAIL failed"
 
 | Item | Points | Automated check |
 |---|---|---|
-| `part1_models.txt` - all 3 models present | 5 | grep for each model name |
+| `part1_models.txt` - Llama-3.2-1B present | 5 | grep case-insensitive |
+| `part1_models.txt` - Mistral-7B present | 5 | grep case-insensitive |
 | `part1_service.txt` - value is `active` | 5 | exact match |
-| `part1_override.txt` - `OLLAMA_MAX_LOADED_MODELS=2` and `OLLAMA_NUM_PARALLEL=4` | 5 | grep both strings |
-| `benchmark_results.json` - valid JSON, 9 entries, all `tokens_per_sec > 0` | 10 | schema + value check |
-| `part2_summary.json` - `ratio_1b_to_7b_short > 1.0` and consistent with benchmark data | 10 | value range + cross-check |
-| `part3_auth_test.json` - status codes 200, 401, 403 | 15 | exact value match |
-| `part3_auth_directive.txt` - contains `auth_request` | 10 | grep case-insensitive |
-| `policy.md` - all 8 sections, ≥ 6 items with `- Rationale:`, "prompt injection" present | 25 | grep + wc |
-| `policy.md` - ≥ 600 words | 15 | `wc -w` |
+| `part1_override.txt` - `OLLAMA_MAX_LOADED_MODELS=2` present | 5 | grep |
+| `part1_override.txt` - `OLLAMA_NUM_PARALLEL=4` present | 5 | grep |
+| `benchmark_results.json` - valid JSON, exactly 9 entries | 5 | schema check |
+| `benchmark_results.json` - all `tokens_per_sec > 0` | 5 | value check |
+| `part2_summary.json` - valid JSON | 5 | parse check |
+| `part2_summary.json` - `ratio_1b_to_7b_short > 1.0` | 10 | value range |
+| `part3_auth_test.json` - `valid_key_status == 200` | 10 | exact value |
+| `part3_auth_test.json` - `wrong_key_status == 401` | 10 | exact value |
+| `part3_auth_test.json` - `blocked_endpoint_status == 403` | 10 | exact value |
+| `part3_auth_directive.txt` - contains `auth_request` | 20 | grep case-insensitive |
 | **Total** | **100** | |
 
 ---
 
-[← Prev: Part 4](part4)
+[← Prev: Part 3](part3)
 
 [← Back to Labs]({{ site.baseurl }}/labs/)
