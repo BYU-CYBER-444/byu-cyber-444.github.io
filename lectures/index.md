@@ -25,8 +25,8 @@ Slide decks are provided as PowerPoint (.pptx) files.
 | [7]({% link schedule/week-07.md %}) | [Patch Management]({{ site.baseurl }}/lectures/CYBER444_Week07_Patch_Management.pptx)  | 
 | [8]({% link schedule/week-08.md %}) | [Data Center Fundamentals]({{ site.baseurl }}/lectures/CYBER444_Week08_Data_Center_Fundamentals.pptx) |
 | [9]({% link schedule/week-09.md %}) | [CIS Benchmarks, DISA STIGs & Compliance]({{ site.baseurl }}/lectures/CYBER444_Week09_CIS_STIG_and_Compliance.pptx) |
-| [10]({% link schedule/week-10.md %}) | [Configuration Management & Cloud Fundamentals]({{ site.baseurl }}/lectures/CYBER444_Week09_Configuration_Management_and_Cloud_Fundamentals.pptx) | 
-| [11]({% link schedule/week-11.md %}) | [Automated Hardening]({{ site.baseurl }}/lectures/CYBER444_Week11_Automated_Hardening.pptx) | 
+| [10]({% link schedule/week-10.md %}) | [Configuration Management & Cloud Fundamentals]({{ site.baseurl }}/lectures/CYBER444_Week10_Configuration_Management_and_Cloud_Fundamentals.pptx) |
+| [11]({% link schedule/week-11.md %}) | [Ansible Fundamentals]({{ site.baseurl }}/lectures/CYBER444_Week11_Ansible_Fundamentals.pptx) |
 | [12]({% link schedule/week-12.md %}) | [Logging, Monitoring & Audit Architecture]({{ site.baseurl }}/lectures/CYBER444_Week12_Logging_Audit_and_Audit_Architecture.pptx) | 
 | [13]() | **Thanksgiving Break - No Class** |
 | [14]({% link schedule/week-14.md %}) | [Container & Hypervisor Security]({{ site.baseurl }}/lectures/CYBER444_Week14_Container_and_Hypervisor_Security.pptx) · [AI Infrastructure & Security]({{ site.baseurl }}/lectures/CYBER444_Week14_AI_Infrastructure_and_Security.pptx) |
