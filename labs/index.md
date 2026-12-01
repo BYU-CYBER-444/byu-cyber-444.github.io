@@ -49,4 +49,4 @@ Both tracks complete these labs.
 |---|---|---|
 | [IT LAB 4]({% link labs/it-lab-04.md %}) | DNSSEC & Email Security Configuration |
 | [IT LAB 12]({% link labs/it-lab-12.md %}) | Prometheus & Grafana Monitoring Stack |
-| [IT LAB 14]({% link labs/it-lab-14.md %}) | AI Inference Server Setup and Governance |
+| [IT LAB 14]({% link labs/it-lab-14/index.md %}) | AI Inference Server Setup and Governance |
