@@ -47,7 +47,7 @@ nav_order: 14
 | Track | Lab |
 |---|---|
 | **Cyber Track** | [CYBER LAB 14 - Docker & Container Security Hardening]({% link labs/cyber-lab-14.md %}) |
-| **IT Track** | [IT LAB 14 - AI Inference Server Setup and Governance]({% link labs/it-lab-14.md %}) |
+| **IT Track** | [IT LAB 14 - AI Inference Server Setup and Governance]({% link labs/it-lab-14/index.md %}) |
 
 
 ---
