@@ -28,8 +28,9 @@ tooling installed, you will be able to:
 ## Tools Required
 
 **VM:** Your instructor has provisioned a Rocky Linux 9 VM named `it-lab14-ai01`
-(16 GB RAM, 4 vCPUs, 40 GB disk). Your username is your Net ID; your password was
-emailed at the start of the semester.
+(16 GB RAM, 4 vCPUs, 40 GB disk). It is reachable at `172.19.x.33` where `x` is
+your subnet's third octet (the same `x` as in Lab 2 and Lab 3's VMs). Your
+username is your Net ID; your password was emailed at the start of the semester.
 
 **Starting conditions:** The VM is a fresh Rocky Linux 9 install. Ollama, Nginx,
 the `requests` Python package, and firewall rules are not yet configured.
