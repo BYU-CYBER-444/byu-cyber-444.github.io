@@ -17,8 +17,11 @@ nav_order: 3
 
 ---
 
-{: .highlight }
-> **Optional background (watch before starting):** [Full NGINX Tutorial](https://www.youtube.com/watch?v=q8OleYuqntY) by TechWorld with Nana covers `upstream` blocks, `proxy_pass`, and `location` routing - the core Nginx concepts for this part.
+**Optional background — watch before starting:**
+
+<iframe width="100%" style="aspect-ratio:16/9;border:0;border-radius:6px" src="https://www.youtube.com/embed/q8OleYuqntY" title="Full NGINX Tutorial - TechWorld with Nana" allowfullscreen></iframe>
+
+TechWorld with Nana — covers `upstream` blocks, `proxy_pass`, and `location` routing: the core Nginx concepts for this part.
 
 The Ollama API should not be directly exposed. Place an Nginx reverse proxy with rate limiting in front.
 

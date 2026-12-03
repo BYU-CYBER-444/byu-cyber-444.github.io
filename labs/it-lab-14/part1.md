@@ -17,8 +17,11 @@ nav_order: 1
 
 ---
 
-{: .highlight }
-> **Optional background (watch before starting):** [Run your own AI (but private)](https://www.youtube.com/watch?v=WxYC9-hBM_g) by NetworkChuck (~25 min) walks through Ollama installation and running local models step by step - close to what this part covers.
+**Optional background — watch before starting:**
+
+<iframe width="100%" style="aspect-ratio:16/9;border:0;border-radius:6px" src="https://www.youtube.com/embed/WxYC9-hBM_g" title="Run your own AI (but private) - NetworkChuck" allowfullscreen></iframe>
+
+NetworkChuck (~25 min) — Ollama installation and running local models on a self-hosted server. Close to what this part covers.
 
 ## Install Prerequisites
 
