@@ -97,6 +97,7 @@ server {
     location /api/generate {
         proxy_pass http://ollama_backend;
         proxy_http_version 1.1;
+        proxy_set_header Host localhost:11434; # ollama is picky with host headers
         proxy_set_header Connection "";
         proxy_read_timeout 300s;
         proxy_send_timeout 300s;
@@ -106,6 +107,7 @@ server {
     location /api/chat {
         proxy_pass http://ollama_backend;
         proxy_http_version 1.1;
+        proxy_set_header Host localhost:11434;
         proxy_set_header Connection "";
         proxy_read_timeout 300s;
     }

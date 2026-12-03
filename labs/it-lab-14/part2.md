@@ -17,7 +17,7 @@ nav_order: 2
 
 ---
 
-Write a Python benchmarking script named `benchmark_inference.py`. **Save it to your home directory (`cd ~` first) and run it from there** - the script saves `benchmark_results.json` to the current working directory, and the capture commands expect it in `~`. A reference implementation is provided below - read it, understand what each section does, then save and run it:
+Write a Python benchmarking script named `benchmark_inference.py`. **Save it to your home directory (`cd ~` first) and run it from there** - the script saves `benchmark_results.json` to the current working directory, and the capture commands expect it in `~`. A reference implementation is provided below - read it, understand what each section does, then save it on your system.
 
 ```python
 #!/usr/bin/env python3
@@ -89,6 +89,8 @@ print("\nResults saved to benchmark_results.json")
 
 {: .warning }
 > **CPU-only performance:** The Mistral 7B model is significantly slower than the 1B/3B models on a CPU-only VM. With `runs=3`, the long prompt combination alone can take 7–10 minutes and may hit the 300-second timeout. **Change `runs=3` to `runs=1` on line 43 before running the script.** Single-run results are sufficient for this lab. If a `requests.exceptions.Timeout` is raised after changing to `runs=1`, the prompt is too long for your hardware - split that one combination out and time it separately.
+
+Now, run the program. Please note the code change indicated in the warning above, since it will save you a lot of time.
 
 ## Part 2 Capture Commands
 
